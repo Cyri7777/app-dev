@@ -3,7 +3,7 @@ My first repository
 # My Top 3 Favorite Anime Series
 
 ## 1. Katekyo Hitman Reborn!
-![Hitman Reborn](https://upload.wikimedia.org/wikipedia/en/9/9b/Katekyo_Hitman_Reborn%21_DVD_volume_1.jpg)
+![Hitman Reborn](https://reborn.fandom.com/wiki/Katekyo_Hitman_Reborn!?file=KHR-logo.png)
 
 **Why I Love It**
 - The mix of comedy and action is amazing  
@@ -15,7 +15,7 @@ My first repository
 ---
 
 ## 2. Attack on Titan
-![Attack on Titan](https://upload.wikimedia.org/wikipedia/en/7/73/Shingeki_no_Kyojin_manga_volume_1.jpg)
+![Attack on Titan](https://attackontitan.fandom.com/wiki/Attack_on_Titan_(Anime)/Image_Gallery?file=Attack_on_Titan_Season_1.jpg)
 
 **Why I Love It**
 - Deep story with unexpected twists  
@@ -27,7 +27,7 @@ My first repository
 ---
 
 ## 3. Bleach
-![Bleach](https://upload.wikimedia.org/wikipedia/en/7/72/Bleach_cover_01.jpg)
+![Bleach](https://bleach.fandom.com/wiki/Books?file=TRBCover.png)
 
 **Why I Love It**
 - Amazing sword fights and spiritual powers  
